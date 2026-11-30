@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benchmark WebGPU Nativo vs TensorFlow.js</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+    button { padding: 10px 16px; font-size: 15px; cursor: pointer; margin-right: 8px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 16px; font-size: 13px; }
+    th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: right; }
+    th { background: #f4f4f4; }
+    td:first-child, th:first-child { text-align: left; }
+    #log { background: #111; color: #0f0; padding: 12px; font-family: monospace; height: 140px; overflow-y: auto; margin-top: 12px; }
+  </style>
+  <!-- TensorFlow.js y backends WebGL / WebGPU -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgpu@4.22.0/dist/tf-backend-webgpu.min.js"></script>
+</head>
+<body>
+  <h1>Benchmark: WebGPU Nativo (WGSL) vs TensorFlow.js</h1>
+  <p>Ejecuta la matriz de pruebas de escalabilidad (N × D) en fp32 con E = 100 épocas.</p>
+
+  <button id="btnRun">Ejecutar Suite Completa</button>
+  <button id="btnCsv" disabled>Descargar CSV (benchmark_navegador.csv)</button>
+
+  <div id="log">Listo para iniciar pruebas...</div>
+
+  <table id="tablaResultados">
+    <thead>
+      <tr>
+        <th>Implementación</th>
+        <th>N (Filas)</th>
+        <th>D (Cols)</th>
+        <th>Warm-up (ms)</th>
+        <th>Upload (ms)</th>
+        <th>Train (ms)</th>
+        <th>ms / Época</th>
+        <th>Total (ms)</th>
+        <th>MSE</th>
+        <th>R²</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script type="module" src="./benchmark.js"></script>
+</body>
+</html>
