@@ -34,4 +34,4 @@ Por medio de la presente dejo el código y los resultados de mis pruebas compara
    ```
    *(En algunas computadoras con Python 3 puede ser `python3 -m http.server 8000`).*
 4. Deja esa terminal abierta mientras pruebas (ahí sigue corriendo el servidor local). Abre **Google Chrome** y entra a `http://localhost:8000/benchmark.html`.
-5. Haz las pruebas pesadas en una pestaña limpia de Chrome para no saturar la memoria de la GPU. También puedes revisar o correr lo de la carpeta `Benchmarks/`.
+5. Haz las pruebas pesadas en una pestaña limpia de Chrome para no saturar la memoria de la GPU. También puedes revisar o correrlo de la carpeta `Benchmarks/`.
