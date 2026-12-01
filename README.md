@@ -1,8 +1,8 @@
 # Regresión Lineal con WebGPU, TensorFlow.js y Python
 
-**TECNOLÓGICO NACIONAL DE MÉXICO**
+**Tecnológico Nacional de México**
 
-**INSTITUTO TECNOLÓGICO DE GUSTAVO A. MADERO**
+**Instituto Tecnológico de Gustavo A. Madero**
 
 **Maestría en Inteligencia Artificial**
 
