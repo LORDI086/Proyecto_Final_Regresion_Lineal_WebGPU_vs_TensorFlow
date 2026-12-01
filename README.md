@@ -1,11 +1,17 @@
 **TECNOLÓGICO NACIONAL DE MÉXICO**
+
 **INSTITUTO TECNOLÓGICO DE GUSTAVO A. MADERO**
+
 **Maestría en Inteligencia Artificial**
 
 # Regresión Lineal con WebGPU, TensorFlow.js y Python
+
 **Proyecto Final de Semestre**
+
 **Primer Semestre**
+
 **Materia: Aprendizaje Automático**
+
 **Docente: Dr. Jorge Ivan Rivalcoba Rivas**
 
 **Autor:** Jesús Eduardo Esquivel Marín
