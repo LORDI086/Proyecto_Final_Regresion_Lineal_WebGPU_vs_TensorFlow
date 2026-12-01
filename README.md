@@ -10,9 +10,9 @@
 
 **Primer Semestre**
 
-**Materia: Aprendizaje Automático**
+**Materia:** Aprendizaje Automático
 
-**Docente: Dr. Jorge Ivan Rivalcoba Rivas**
+**Docente:** Dr. Jorge Ivan Rivalcoba Rivas
 
 **Autor:** Jesús Eduardo Esquivel Marín
 
