@@ -1,4 +1,4 @@
-# Regresión Lineal con WebGPU, TensorFlow.js y Python
+# Implementación Vectorizada de Regresión Lineal en WebGPU y Evaluación de Rendimiento frente a TensorFlow
 
 **Tecnológico Nacional de México**
 
